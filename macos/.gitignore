@@ -1,0 +1,8 @@
+config.json
+data/
+.venv/
+__pycache__/
+*.pyc
+*.session
+*.session-journal
+.DS_Store
